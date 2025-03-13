@@ -1,3 +1,2 @@
-# Arquitectura 
+# Arquitectura de mi proyecto
 
-arquitectura de mi proyecto
